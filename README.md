@@ -1,2 +1,4 @@
-# DPCTS
-This is the experiment code for our proposed DPCTS model.
+This repository is temporarily redirected for anonymous review.
+
+Please refer to the anonymized repository:
+https://github.com/dpcts-anonymous/DPCTS
